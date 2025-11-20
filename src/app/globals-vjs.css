@@ -1,0 +1,8 @@
+.vjs-big-play-button {
+    border: none !important;
+    background: rgba(43, 51, 63, 0.5) !important;
+}
+
+.vjs-poster {
+    filter: brightness(0.8) !important;
+}
